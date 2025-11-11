@@ -21,6 +21,7 @@
     "THEME_NAME": "MassucattiModernDark",
     "FONT_FAMILY": "Segoe UI",
     "APP_ICON_NAME": "",
+    "LOGO_NAME": "logo.png",
     "BTN_COLORS": {
       "main": {
         "normal": "#007BFF",
